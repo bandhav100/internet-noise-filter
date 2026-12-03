@@ -1,34 +1,34 @@
 TREND INTELLIGENCE REPORT
 
-Date: 2026-12-02
+Date: 2026-12-03
 
 
 TREND SCORES
 
-AI: 77
-Programming: 18
+AI: 83
+Programming: 21
 Security: 10
-Startups: 2
+Startups: 6
 
 TREND CHANGES
 
-AI: 10
-Programming: 4
-Security: 3
-Startups: 0
+AI: 6
+Programming: 3
+Security: 0
+Startups: 4
 
 TOP TOPICS
 
 ai
-claude
-source
-agent
 code
-people
-data
-weight
-space
-linux
+agent
+died
+anthropic
+source
+nvidia
+rust
+apple
+ceo
 
 AI GENERATED INSIGHTS
 
