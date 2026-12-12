@@ -5,30 +5,30 @@ Date: 2026-12-12
 
 TREND SCORES
 
-AI: 77
-Programming: 19
-Security: 20
+AI: 71
+Programming: 10
+Security: 21
 Startups: 8
 
 TREND CHANGES
 
-AI: 2
-Programming: -1
-Security: 4
-Startups: 2
+AI: -6
+Programming: -9
+Security: 1
+Startups: 0
 
 TOP TOPICS
 
 ai
 data
-code
-google
-rust
-claude
+models
+pdf
+internet
+security
 agent
-lean
-linux
-cloudflare
+don
+claude
+game
 
 AI GENERATED INSIGHTS
 
