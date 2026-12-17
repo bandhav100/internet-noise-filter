@@ -5,33 +5,32 @@ Date: 2026-12-17
 
 TREND SCORES
 
-AI: 86
-Programming: 16
+AI: 80
+Programming: 12
 Security: 22
 Startups: 2
 
 TREND CHANGES
 
-AI: 7
-Programming: -5
-Security: -2
+AI: -6
+Programming: -4
+Security: 0
 Startups: 0
 
 TOP TOPICS
 
 ai
 agent
-source
-openai
+gemini
 google
 models
-gemini
-world
+source
 cyber
+claude
 linux
+openai
 
 AI GENERATED INSIGHTS
 
 - AI remains the dominant technology trend across all monitored sources.
-- AI is the fastest growing trend in the latest analysis cycle.
-- AI discussions are being driven by ai, agent, openai, anthropic.
+- AI discussions are being driven by ai, agent, openai.
