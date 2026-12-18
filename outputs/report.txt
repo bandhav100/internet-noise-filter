@@ -1,37 +1,37 @@
 TREND INTELLIGENCE REPORT
 
-Date: 2026-12-17
+Date: 2026-12-18
 
 
 TREND SCORES
 
-AI: 61
-Programming: 15
+AI: 63
+Programming: 20
 Security: 20
 Startups: 2
 
 TREND CHANGES
 
-AI: -19
-Programming: 3
-Security: -2
+AI: 2
+Programming: 5
+Security: 0
 Startups: 0
 
 TOP TOPICS
 
 ai
 google
-gemini
 claude
+gemini
 ios
+data
+anthropic
 alternative
-life
-incident
+tech
 security
-26
 
 AI GENERATED INSIGHTS
 
 - AI remains the dominant technology trend across all monitored sources.
 - Programming is the fastest growing trend in the latest analysis cycle.
-- AI discussions are being driven by ai, openai.
+- AI discussions are being driven by ai, anthropic, openai.
