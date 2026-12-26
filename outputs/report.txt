@@ -5,34 +5,33 @@ Date: 2026-12-26
 
 TREND SCORES
 
-AI: 78
-Programming: 18
-Security: 18
+AI: 76
+Programming: 15
+Security: 19
 Startups: 2
 
 TREND CHANGES
 
-AI: -1
-Programming: 2
-Security: -1
-Startups: -1
+AI: -2
+Programming: -3
+Security: 1
+Startups: 0
 
 TOP TOPICS
 
 ai
-christmas
 opus
-anthropic
-code
+data
+christmas
 claude
 tell
+anthropic
 source
-files
-agent
+model
+code
 
 AI GENERATED INSIGHTS
 
 - AI remains the dominant technology trend across all monitored sources.
-- Programming is the fastest growing trend in the latest analysis cycle.
+- Security is the fastest growing trend in the latest analysis cycle.
 - AI discussions are being driven by ai, anthropic, agent.
-- SpaceX remains a highly visible innovation topic.
