@@ -5,33 +5,33 @@ Date: 2026-12-29
 
 TREND SCORES
 
-AI: 72
-Programming: 10
-Security: 26
-Startups: 7
+AI: 82
+Programming: 9
+Security: 29
+Startups: 11
 
 TREND CHANGES
 
-AI: 13
-Programming: -2
-Security: 1
-Startups: -2
+AI: 10
+Programming: -1
+Security: 3
+Startups: 4
 
 TOP TOPICS
 
 ai
-agent
 anthropic
 claude
+agent
+3d
+model
 linux
-old
-users
-source
-data
-tell
+2027
+future
+work
 
 AI GENERATED INSIGHTS
 
 - AI remains the dominant technology trend across all monitored sources.
 - AI is the fastest growing trend in the latest analysis cycle.
-- AI discussions are being driven by ai, agent, anthropic.
+- AI discussions are being driven by ai, anthropic, agent.
