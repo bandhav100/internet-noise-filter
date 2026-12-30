@@ -5,29 +5,29 @@ Date: 2026-12-30
 
 TREND SCORES
 
-AI: 79
-Programming: 11
-Security: 26
+AI: 77
+Programming: 19
+Security: 19
 Startups: 11
 
 TREND CHANGES
 
-AI: -3
-Programming: 2
-Security: -3
+AI: -2
+Programming: 8
+Security: -7
 Startups: 0
 
 TOP TOPICS
 
 ai
-claude
 anthropic
-model
+claude
 source
-3d
-agent
-linux
-future
+model
+code
+work
+live
+agents
 2027
 
 AI GENERATED INSIGHTS
