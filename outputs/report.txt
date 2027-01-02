@@ -5,33 +5,34 @@ Date: 2027-01-02
 
 TREND SCORES
 
-AI: 67
-Programming: 10
+AI: 63
+Programming: 14
 Security: 12
 Startups: 6
 
 TREND CHANGES
 
-AI: 3
-Programming: -6
-Security: 3
-Startups: -2
+AI: -4
+Programming: 4
+Security: 0
+Startups: 0
 
 TOP TOPICS
 
 ai
-grok
+pdf
 2027
 claude
+grok
 tell
-pdf
-source
-iran
 startups
 game
+rust
+source
 
 AI GENERATED INSIGHTS
 
 - AI remains the dominant technology trend across all monitored sources.
-- AI is the fastest growing trend in the latest analysis cycle.
-- AI discussions are being driven by ai, anthropic.
+- Programming is the fastest growing trend in the latest analysis cycle.
+- AI discussions are being driven by ai.
+- NVIDIA continues to play a major role in technology discussions.
